@@ -1,0 +1,58 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dll
+*.dylib
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# === Virtualenv ===
+.venv/
+venv/
+env/
+
+# === Logs / Temp ===
+logs/
+tmp/
+*.log
+*.tmp
+*.bak
+
+# === Env ===
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# === Models & large artifacts (keep out of Git) ===
+models/*.onnx
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.tflite
+models/*.zip
+models/*.tar
+models/*.tar.gz
+models/*.npz
+models/*.pkl
+models/*.bin
+models/*.weights
+
+# === Generated data (optional, if you create these) ===
+sessions/
+uploads/
+data/
+__temp__/
+__output__/
+
+# === OS / Editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
